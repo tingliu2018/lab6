@@ -1,6 +1,6 @@
 
 /**
- * Tests the Lab 5 implementation of the DoublyLinkedList class.
+ * Tests the Lab 6 implementation of the DoublyLinkedList class.
  * 
  * @author Prof. White
  * @version Fall 2019
